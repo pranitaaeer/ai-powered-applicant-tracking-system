@@ -14,10 +14,10 @@ import {
 
 const navItems = [
   { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
-  { name: "Candidates", href: "/candidates", icon: Users },
-  { name: "Jobs", href: "/jobs", icon: BriefcaseBusiness },
-  { name: "Interviews", href: "/interviews", icon: CalendarDays },
-  { name: "Settings", href: "/settings", icon: Settings },
+  { name: "Candidates", href: "/dashboard/candidates", icon: Users },
+  { name: "Jobs", href: "/dashboard/jobs", icon: BriefcaseBusiness },
+  { name: "Interviews", href: "/dashboard/interviews", icon: CalendarDays },
+  { name: "Settings", href: "/dashboard/settings", icon: Settings },
 ];
 
 export default function Sidebar() {
